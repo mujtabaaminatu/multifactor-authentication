@@ -1,0 +1,18 @@
+# Personal / ethics documents
+*.docx
+*.pdf
+
+# Survey responses (participant privacy)
+*.csv
+
+# Auto-generated data folder
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
